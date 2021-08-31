@@ -1,4 +1,3 @@
-# Como instalar o SIGAA Remix (Versão Tampermonkey):
 Para instalar o SIGAA Remix (Versão Tampermonkey) você precisará instalar primeiro a extensão ```Tampermonkey``` para o SIGAA Remix funcionar.
 ### Download:
 1ª Etapa) [Instalar a extensão Tampermonkey para executar o SIGAA Remix](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo)<br>
