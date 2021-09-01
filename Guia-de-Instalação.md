@@ -1,11 +1,9 @@
-# Como instalar (Chrome Web Store):
-
-
 <img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/tela10.png" width="500" />
 
 <br>
 
 <img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/tela11.png" />
+<br>
 (Mensagem padrão de instalação de extenção no Chrome)
 
 ### Download:
