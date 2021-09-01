@@ -1,3 +1,8 @@
+A borda lateral é removida para melhor aproveitamento da tela:
+<br>
+<img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/borda_lateral.png" />
+<br>
+<br>
 Novos ícones em alta resolução:
 <br>
 <img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/tela7.png" />
@@ -16,7 +21,6 @@ Vários temas para customizar a interface do seu SIGAA:
 <br>
 
 No SIGAA Remix você pode criar um tema customizado do seu jeito:
-<br>
 <br>
 
 <img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/tela9.png" />
