@@ -35,4 +35,9 @@ Para evitar qualquer problema com atualizações futuras do SIGAA, é adicionado
 
 <br>
 
-<img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/botao_calculadora.png"/>
+O SIGAA Remix conta com uma calculadora de códigos de horário SIGAA para facilitar o dia a dia do estudante:
+<br>
+<br>
+<img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/calculadora.png"/> <img src="https://raw.githubusercontent.com/luisrguerra/unb-sigaa-remix/main/fotos/botao_calculadora.png"/>
+
+<br>
